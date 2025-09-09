@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lighting - MAA SANDHYA ELECTRONICS</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #001f3f, #004e92, #00c6ff);
+      color: #fff;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 28px;
+      background: rgba(0,0,0,0.35);
+      backdrop-filter: blur(6px);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      box-shadow: 0 3px 15px rgba(0,0,0,0.6);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.6rem;
+      color: #ffed75;
+    }
+    .contact-btn {
+      background: linear-gradient(90deg, #f9d423, #ff4e50);
+      padding: 10px 18px;
+      border-radius: 8px;
+      color: #001;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 0 0 18px #ffed75;
+      transition: 0.25s;
+    }
+    .contact-btn:hover {
+      box-shadow: 0 0 28px #ffe600, 0 0 50px #ff4e50;
+      transform: scale(1.05);
+    }
+    .container {
+      padding: 28px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #ffed75;
+      text-shadow: 0 0 15px rgba(255,230,0,0.7);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 22px;
+    }
+    .card {
+      background: rgba(255,255,255,0.05);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 0 20px rgba(255,230,0,0.3);
+      transition: 0.3s;
+      text-align: center;
+      padding-bottom: 10px;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 0 30px rgba(255,255,100,0.8);
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-bottom: 3px solid #ffe600;
+      box-shadow: 0 0 20px rgba(255,230,0,0.4);
+    }
+    .card h3 {
+      margin: 12px;
+      color: #ffe75c;
+      font-size: 1.2rem;
+    }
+    .card p {
+      margin: 0 12px 14px;
+      font-size: 0.9rem;
+      color: #fdfde7;
+    }
+    .contact-card {
+      margin-top: 50px;
+      background: rgba(0,0,0,0.4);
+      padding: 20px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 0 22px rgba(255,230,0,0.4);
+    }
+    .contact-card h2 {
+      margin-bottom: 12px;
+      color: #ffe75c;
+    }
+    .contact-card p, .contact-card a {
+      font-size: 0.95rem;
+      color: #f0faff;
+      text-decoration: none;
+    }
+    .map {
+      margin-top: 15px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 0 20px rgba(0,0,0,0.6);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Lighting 💡</h1>
+    <a href="#contact" class="contact-btn">Contact Us</a>
+  </header>
+
+  <div class="container">
+    <h2>Our Lighting Products</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://m.media-amazon.com/images/I/71awhmJDgDL.jpg" alt="LED Bulbs">
+        <h3>LED Bulbs</h3>
+        <p>Bright & energy-efficient LED bulbs for all needs.</p>
+      </div>
+      <div class="card">
+        <img src="https://in.shop.lighting.philips.com/cdn/shop/files/3_62b36d1c-fe9a-4eda-bf5b-84cc81d2b8d8.jpg?v=1747311591" alt="Tube Lights">
+        <h3>Tube Lights</h3>
+        <p>Durable tube lights for homes and offices.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.picxy.com/cache/2024/8/13/5fa3e30b5bc9d84da70061907fc7c7fb.jpg" alt="Chandeliers">
+        <h3>Chandeliers</h3>
+        <p>Elegant chandeliers for stylish interiors.</p>
+      </div>
+      <div class="card">
+        <img src="https://vorlane.com/wp-content/uploads/2022/12/LED-Street-Light-Manufacturer-7.png" alt="Street Lights">
+        <h3>Street Lights</h3>
+        <p>High-power outdoor street lights for safety.</p>
+      </div>
+    </div>
+
+    <!-- Contact -->
+    <div id="contact" class="contact-card">
+      <h2>Contact & Location</h2>
+      <p><strong>Name:</strong> Uttam Sahoo</p>
+      <p><strong>Address:</strong> Milannagar, Tamluk, West Bengal 721627</p>
+      <p><strong>Phone:</strong> <a href="tel:+919609090126">+91 9609090126</a></p>
+      <p><strong>WhatsApp:</strong> <a href="https://wa.me/919609090126" target="_blank">Chat on WhatsApp</a></p>
+      <p><strong>Email:</strong> <a href="mailto:uttamsahu29785@gmail.com">uttamsahu29785@gmail.com</a></p>
+      <div class="map">
+        <iframe src="https://www.google.com/maps?q=Milannagar,+Tamluk,+West+Bengal+721627&output=embed" 
+        width="100%" height="220" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tools & Equipment - MAA SANDHYA ELECTRONICS</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    body {margin:0;font-family:"Poppins",sans-serif;background:linear-gradient(135deg,#001f3f,#004e92,#00c6ff);color:#fff;}
+    header{display:flex;justify-content:space-between;align-items:center;padding:16px 28px;background:rgba(0,0,0,0.35);backdrop-filter:blur(6px);position:sticky;top:0;z-index:10;box-shadow:0 3px 15px rgba(0,0,0,0.6);}
+    header h1{margin:0;font-size:1.6rem;color:#00eaff;}
+    .contact-btn{background:linear-gradient(90deg,#00c6ff,#0072ff);padding:10px 18px;border-radius:8px;color:#001;font-weight:bold;text-decoration:none;box-shadow:0 0 18px #00c6ff;transition:0.25s;}
+    .contact-btn:hover{box-shadow:0 0 28px #00eaff,0 0 50px #00c6ff;transform:scale(1.05);}
+    .container{padding:28px;max-width:1100px;margin:auto;}
+    h2{text-align:center;margin-bottom:25px;color:#aeeeff;text-shadow:0 0 15px rgba(0,200,255,0.7);}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;}
+    .card{background:rgba(255,255,255,0.05);border-radius:14px;overflow:hidden;box-shadow:0 0 20px rgba(0,198,255,0.3);transition:0.3s;text-align:center;padding-bottom:10px;}
+    .card:hover{transform:translateY(-8px);box-shadow:0 0 30px rgba(0,230,255,0.7);}
+    .card img{width:100%;height:200px;object-fit:cover;border-bottom:3px solid #00c6ff;box-shadow:0 0 20px rgba(0,198,255,0.4);}
+    .card h3{margin:12px;color:#00eaff;font-size:1.2rem;}
+    .card p{margin:0 12px 14px;font-size:0.9rem;color:#d6f6ff;}
+    .contact-card{margin-top:50px;background:rgba(0,0,0,0.4);padding:20px;border-radius:12px;text-align:center;box-shadow:0 0 22px rgba(0,198,255,0.4);}
+    .contact-card h2{margin-bottom:12px;color:#00c6ff;}
+    .contact-card p,.contact-card a{font-size:0.95rem;color:#f0faff;text-decoration:none;}
+    .map{margin-top:15px;border-radius:10px;overflow:hidden;box-shadow:0 0 20px rgba(0,0,0,0.6);}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Tools & Equipment 🔧</h1>
+    <a href="#contact" class="contact-btn">Contact Us</a>
+  </header>
+
+  <div class="container">
+    <h2>Our Tools & Equipment</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1599140781045-7c8f7d98ae51?auto=format&fit=crop&w=600&q=80" alt="Tester">
+        <h3>Testers</h3>
+        <p>High-quality testers for electrical measurements.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1616628188854-1b6a0c97c7c1?auto=format&fit=crop&w=600&q=80" alt="Pliers">
+        <h3>Pliers</h3>
+        <p>Durable insulated pliers for professional work.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1616628072150-32a5a0d32788?auto=format&fit=crop&w=600&q=80" alt="Multimeter">
+        <h3>Multimeters</h3>
+        <p>Digital and analog multimeters for accuracy.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1621905251911-c9e76c3ccf0c?auto=format&fit=crop&w=600&q=80" alt="Drill">
+        <h3>Drills</h3>
+        <p>Powerful electric drills and tool kits.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1606813902916-f902de881c64?auto=format&fit=crop&w=600&q=80" alt="Screwdrivers">
+        <h3>Screwdrivers</h3>
+        <p>Insulated screwdriver sets for safety and precision.</p>
+      </div>
+    </div>
+
+    <!-- Contact -->
+    <div id="contact" class="contact-card">
+      <h2>Contact & Location</h2>
+      <p><strong>Name:</strong> Uttam Sahoo</p>
+      <p><strong>Address:</strong> Milannagar, Tamluk, West Bengal 721627</p>
+      <p><strong>Phone:</strong> <a href="tel:+919609090126">+91 9609090126</a></p>
+      <p><strong>WhatsApp:</strong> <a href="https://wa.me/919609090126" target="_blank">Chat on WhatsApp</a></p>
+      <p><strong>Email:</strong> <a href="mailto:uttamsahu29785@gmail.com">uttamsahu29785@gmail.com</a></p>
+      <div class="map">
+        <iframe src="https://www.google.com/maps?q=Milannagar,+Tamluk,+West+Bengal+721627&output=embed" 
+        width="100%" height="220" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MAA SANDHYA ELECTRONICS</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(-45deg, #1e3c72, #2a5298, #00c6ff, #0072ff);
+      background-size: 400% 400%;
+      animation: gradientMove 12s ease infinite;
+      color: #fff;
+      line-height: 1.6;
+    }
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 1.5rem;
+      background: linear-gradient(90deg, #0072ff, #00c6ff);
+      color: #fff;
+      position: fixed;
+      top: 0; left: 0; width: 100%;
+      z-index: 1000;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.5);
+    }
+    nav h2 { font-size: 1.4rem; font-weight: 700; }
+    nav ul { display: flex; list-style: none; gap: 0.6rem; }
+    nav ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-size: 1rem;
+      padding: 0.45rem 0.6rem;
+      border-radius: 6px;
+      transition: 0.25s;
+    }
+    nav ul li a:hover {
+      background: #ffea00;
+      color: #222;
+      box-shadow: 0 0 12px #ffea00;
+    }
+    .lang-btn {
+      padding: 6px 12px;
+      border: none;
+      border-radius: 6px;
+      background: #ffea00;
+      color: #222;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    header {
+      text-align: center;
+      padding: 7rem 1.5rem 5rem;
+      background: linear-gradient(135deg, #00c6ff, #0072ff);
+      color: #fff;
+      border-bottom-left-radius: 30px;
+      border-bottom-right-radius: 30px;
+      animation: fadeIn 1.2s ease-in;
+      box-shadow: inset 0 0 0 2000px rgba(0,0,0,0.25);
+    }
+    header h1 { font-size: 2.8rem; font-weight: 800; text-shadow: 0 0 15px rgba(0,0,0,0.3); }
+    header p { margin-top: 0.5rem; font-size: 1.15rem; opacity: 0.95; }
+    a.button, a.glow-button {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.8rem 1.8rem;
+      border-radius: 25px;
+      font-weight: 600;
+      text-decoration: none;
+      color: #fff;
+      transition: 0.3s;
+    }
+    a.button {
+      background: linear-gradient(90deg, #ff512f, #dd2476);
+      box-shadow: 0 0 15px rgba(255,80,120,0.8);
+    }
+    a.button:hover {
+      box-shadow: 0 0 25px #ff4d79, 0 0 50px #ff4d79;
+      transform: scale(1.05);
+    }
+    a.glow-button {
+      background: linear-gradient(90deg, #00ff99, #00ccff);
+      box-shadow: 0 0 20px #00e6e6, 0 0 40px #00ccff, 0 0 60px #00ffcc;
+      animation: glowPulse 2s infinite alternate;
+    }
+    @keyframes glowPulse {
+      from { box-shadow: 0 0 15px #00e6e6, 0 0 25px #00ccff, 0 0 40px #00ffcc; }
+      to { box-shadow: 0 0 25px #00ffcc, 0 0 40px #00e6ff, 0 0 60px #00e6e6; }
+    }
+    section {
+      padding: 3.5rem 1.5rem;
+      text-align: center;
+      scroll-margin-top: 90px;
+      animation: fadeSlideUp 1s ease both;
+    }
+    section h2 {
+      font-size: 1.9rem;
+      margin-bottom: 1rem;
+      color: #ffea00;
+      text-shadow: 0 0 10px rgba(255,234,0,0.7);
+    }
+    section p { max-width: 780px; margin: 0 auto; font-size: 1.05rem; }
+    .about-images { display: flex; justify-content: center; flex-wrap: wrap; gap: 1rem; margin-top: 1.5rem; }
+    .about-images img {
+      width: 120px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0,198,255,0.6);
+      transition: transform 0.3s;
+    }
+    .about-images img:hover {
+      transform: scale(1.08);
+      box-shadow: 0 0 30px rgba(255,234,0,0.8);
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.2rem;
+      margin-top: 2rem;
+    }
+    .card {
+      background: rgba(255,255,255,0.08);
+      padding: 1.5rem;
+      border-radius: 15px;
+      text-align: center;
+      color: #fff;
+      text-decoration: none;
+      transition: 0.3s;
+      box-shadow: 0 0 12px rgba(0,0,0,0.3);
+    }
+    .card img { width: 70px; margin-bottom: 1rem; }
+    .card h3 { font-size: 1.2rem; margin-bottom: 0.5rem; }
+    .card p { font-size: 0.9rem; }
+    .card:hover {
+      background: rgba(0,198,255,0.3);
+      transform: translateY(-5px);
+      box-shadow: 0 0 20px #00e6ff, 0 0 35px #00c6ff;
+    }
+    .contact-info { margin-top: 1.5rem; font-size: 1.05rem; line-height: 1.8; }
+    .contact-info a { color: #ffea00; text-decoration: none; font-weight: 600; }
+    .map { margin-top: 1.5rem; border-radius: 15px; overflow: hidden; box-shadow: 0 0 20px rgba(0,0,0,0.5); }
+    footer {
+      text-align: center;
+      padding: 1.2rem;
+      font-size: 0.9rem;
+      background: linear-gradient(90deg, #2c3e50, #4ca1af);
+      color: #fff;
+      margin-top: 1.2rem;
+    }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes fadeSlideUp { from { opacity: 0; transform: translateY(25px); } to { opacity: 1; transform: translateY(0); } }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <h2 id="nav-title"></h2>
+    <ul>
+      <li><a id="nav-home" href="#home"></a></li>
+      <li><a id="nav-about" href="#about"></a></li>
+      <li><a id="nav-products" href="#products"></a></li>
+      <li><a id="nav-services" href="#services"></a></li>
+      <li><a id="nav-contact" href="#contact"></a></li>
+    </ul>
+    <button class="lang-btn" id="lang-toggle"></button>
+  </nav>
+
+  <!-- Hero -->
+  <header id="home">
+    <h1 id="hero-title"></h1>
+    <p id="hero-sub"></p>
+    <a class="button" id="btn-products" href="#products"></a><br>
+    <a class="glow-button" id="btn-contact" href="#contact"></a>
+  </header>
+
+  <!-- About -->
+<section id="about">
+  <h2 id="about-title">About Us</h2>
+  <p id="about-text">We provide all kinds of electrical items for your home and business.</p>
+  <div class="about-images">
+    <a href="https://www.bajajelectricals.com/collections/lamps?srsltid=AfmBOoq2pB7oZ43mAm3K4eRddN0fY1n9ehuvJfiimMJXM4uZyCbW8QWT" target="_blank">
+      <img src="https://img.icons8.com/color/96/light-on.png" alt="Light">
+    </a>
+    <a href="https://pritamworld.com/" target="_blank">
+      <img src="https://img.icons8.com/color/96/electrical.png" alt="Wiring">
+    </a>
+    <a href="https://www.bajajelectricals.com/collections/fans?srsltid=AfmBOopL_D3NeZ5lNZUC56eidD0KP00Bud-9LDpnlI4SkDp-E0YHHQYv" target="_blank">
+      <img src="https://img.icons8.com/color/96/fan.png" alt="Fan">
+    </a>
+  </div>
+</section>
+
+
+  <!-- Products -->
+  <section id="products">
+    <h2 id="products-title"></h2>
+    <div class="products">
+      <a href="wiring.html" class="card"><img src="https://img.icons8.com/color/96/electrical.png"/><h3 id="p1-title"></h3><p id="p1-desc"></p></a>
+      <a href="lighting.html" class="card"><img src="https://img.icons8.com/color/96/light-on.png"/><h3 id="p2-title"></h3><p id="p2-desc"></p></a>
+      <a href="switchgear.html" class="card"><img src="https://img.icons8.com/color/96/electrical-threshold.png"/><h3 id="p3-title"></h3><p id="p3-desc"></p></a>
+      <a href="power.html" class="card"><img src="https://img.icons8.com/color/96/battery.png"/><h3 id="p4-title"></h3><p id="p4-desc"></p></a>
+      <a href="appliances.html" class="card"><img src="https://img.icons8.com/color/96/fan.png"/><h3 id="p5-title"></h3><p id="p5-desc"></p></a>
+      <a href="tools.html" class="card"><img src="https://img.icons8.com/color/96/maintenance.png"/><h3 id="p6-title"></h3><p id="p6-desc"></p></a>
+      <a href="others.html" class="card"><img src="https://img.icons8.com/color/96/electrical-sensor.png"/><h3 id="p7-title"></h3><p id="p7-desc"></p></a>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2 id="contact-title"></h2>
+    <div class="contact-info">
+      <p><b id="c-name-label"></b> Uttam Sahoo</p>
+      <p><b id="c-phone-label"></b> <a href="https://wa.me/919609090126" target="_blank">+91 9609090126</a></p>
+      <p><b id="c-email-label"></b> <a href="mailto:uttamsahu29785@gmail.com">uttamsahu29785@gmail.com</a></p>
+      <p><b id="c-location-label"></b> Milannagar, Tamluk, West Bengal - 721627</p>
+    </div>
+    <div class="map">
+      <iframe src="https://www.google.com/maps?q=Milannagar,+Tamluk,+West+Bengal+721627&output=embed" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p id="footer-text"></p>
+  </footer>
+
+  <script>
+    const dict = {
+      en: {
+        navTitle: "MAA SANDHYA",
+        navHome: "Home",
+        navAbout: "About",
+        navProducts: "Products",
+        navServices: "Services",
+        navContact: "Contact",
+        heroTitle: "MAA SANDHYA ELECTRONICS",
+        heroSub: "Your Trusted Electrical & Electronics Partner in Milannagar ⚡",
+        btnProducts: "⚡ Explore Our Products",
+        btnContact: "📩 Contact Us",
+        aboutTitle: "About Us",
+        aboutText: "MAA SANDHYA ELECTRONICS has been a trusted name in Milannagar, Tamluk, for delivering quality electrical and electronic solutions. We offer a wide range of products – from wires, cables, lighting, and switchgear to inverters, solar panels, appliances, and tools. Our mission is simple: to power homes, offices, and industries with reliable, safe, and affordable products.",
+        productsTitle: "Our Products",
+        p1Title: "Wiring & Cables", p1Desc: "Copper/Aluminum wires, ethernet cables, adapters.",
+        p2Title: "Lighting", p2Desc: "LED bulbs, tube lights, chandeliers, street lights.",
+        p3Title: "Switchgear", p3Desc: "Switches, sockets, MCBs, DBs, fuses.",
+        p4Title: "Power & Backup", p4Desc: "Inverters, UPS, batteries, solar panels.",
+        p5Title: "Home Appliances", p5Desc: "Fans, geysers, heaters, coolers, mixers.",
+        p6Title: "Tools & Equipment", p6Desc: "Testers, pliers, multimeters, drills.",
+        p7Title: "Other Items", p7Desc: "Conduits, casing, cable trays, doorbells.",
+        contactTitle: "Contact Us",
+        cNameLabel: "Name:",
+        cPhoneLabel: "WhatsApp / Mobile:",
+        cEmailLabel: "Email:",
+        cLocationLabel: "Location:",
+        footerText: "© 2025 MAA SANDHYA ELECTRONICS | Powering Homes & Businesses ⚡"
+      },
+      bn: {
+        navTitle: "মা সন্ধ্যা",
+        navHome: "হোম",
+        navAbout: "আমাদের সম্পর্কে",
+        navProducts: "পণ্য",
+        navServices: "সেবা",
+        navContact: "যোগাযোগ",
+        heroTitle: "মা সন্ধ্যা ইলেকট্রনিক্স",
+        heroSub: "মিলাননগরে আপনার বিশ্বস্ত বৈদ্যুতিক ও ইলেকট্রনিক্স সঙ্গী ⚡",
+        btnProducts: "⚡ আমাদের পণ্যসমূহ দেখুন",
+        btnContact: "📩 যোগাযোগ করুন",
+        aboutTitle: "আমাদের সম্পর্কে",
+        aboutText: "মা সন্ধ্যা ইলেকট্রনিক্স মিলাননগর, তমলুকে একটি বিশ্বস্ত নাম যা মানসম্মত বৈদ্যুতিক ও ইলেকট্রনিক্স সমাধান সরবরাহ করে। আমরা বিভিন্ন ধরনের পণ্য সরবরাহ করি – তার, কেবল, আলো, সুইচগিয়ার থেকে শুরু করে ইনভার্টার, সোলার প্যানেল, যন্ত্রপাতি এবং টুলস। আমাদের লক্ষ্য সহজ: নির্ভরযোগ্য, নিরাপদ এবং সাশ্রয়ী মূল্যের পণ্য দিয়ে ঘর, অফিস এবং শিল্পকে শক্তি প্রদান।",
+        productsTitle: "আমাদের পণ্য",
+        p1Title: "ওয়্যারিং ও কেবল", p1Desc: "তামা/অ্যালুমিনিয়াম তার, ইথারনেট কেবল, অ্যাডাপ্টার।",
+        p2Title: "আলোকসজ্জা", p2Desc: "এলইডি বাল্ব, টিউব লাইট, ঝাড়বাতি, স্ট্রিট লাইট।",
+        p3Title: "সুইচগিয়ার", p3Desc: "সুইচ, সকেট, এমসিবি, ডিস্ট্রিবিউশন বোর্ড, ফিউজ।",
+        p4Title: "পাওয়ার ও ব্যাকআপ", p4Desc: "ইনভার্টার, ইউপিএস, ব্যাটারি, সোলার প্যানেল।",
+        p5Title: "গৃহস্থালী যন্ত্রপাতি", p5Desc: "ফ্যান, গিজার, হিটার, কুলার, মিক্সার।",
+        p6Title: "টুলস ও সরঞ্জাম", p6Desc: "টেস্টার, প্লায়ার্স, মাল্টিমিটার, ড্রিল।",
+        p7Title: "অন্যান্য সামগ্রী", p7Desc: "কনডুইট, কেসিং, কেবল ট্রে, ডোরবেল।",
+        contactTitle: "যোগাযোগ করুন",
+        cNameLabel: "নাম:",
+        cPhoneLabel: "হোয়াটসঅ্যাপ / মোবাইল:",
+        cEmailLabel: "ইমেইল:",
+        cLocationLabel: "ঠিকানা:",
+        footerText: "© ২০২৫ মা সন্ধ্যা ইলেকট্রনিক্স | ঘর ও ব্যবসার শক্তি ⚡"
+      }
+    };
+
+    function setLang(lang) {
+      localStorage.setItem("lang", lang);
+      document.documentElement.lang = lang;
+      const d = dict[lang];
+      document.getElementById("nav-title").innerText = d.navTitle;
+      document.getElementById("nav-home").innerText = d.navHome;
+      document.getElementById("nav-about").innerText = d.navAbout;
+      document.getElementById("nav-products").innerText = d.navProducts;
+      document.getElementById("nav-services").innerText = d.navServices;
+      document.getElementById("nav-contact").innerText = d.navContact;
+      document.getElementById("lang-toggle").innerText = (lang === "en" ? "বাংলা" : "English");
+      document.getElementById("hero-title").innerText = d.heroTitle;
+      document.getElementById("hero-sub").innerText = d.heroSub;
+      document.getElementById("btn-products").innerText = d.btnProducts;
+      document.getElementById("btn-contact").innerText = d.btnContact;
+      document.getElementById("about-title").innerText = d.aboutTitle;
+      document.getElementById("about-text").innerText = d.aboutText;
+      document.getElementById("products-title").innerText = d.productsTitle;
+      document.getElementById("p1-title").innerText = d.p1Title;
+      document.getElementById("p1-desc").innerText = d.p1Desc;
+      document.getElementById("p2-title").innerText = d.p2Title;
+      document.getElementById("p2-desc").innerText = d.p2Desc;
+      document.getElementById("p3-title").innerText = d.p3Title;
+      document.getElementById("p3-desc").innerText = d.p3Desc;
+      document.getElementById("p4-title").innerText = d.p4Title;
+      document.getElementById("p4-desc").innerText = d.p4Desc;
+      document.getElementById("p5-title").innerText = d.p5Title;
+      document.getElementById("p5-desc").innerText = d.p5Desc;
+      document.getElementById("p6-title").innerText = d.p6Title;
+      document.getElementById("p6-desc").innerText = d.p6Desc;
+      document.getElementById("p7-title").innerText = d.p7Title;
+      document.getElementById("p7-desc").innerText = d.p7Desc;
+      document.getElementById("contact-title").innerText = d.contactTitle;
+      document.getElementById("c-name-label").innerText = d.cNameLabel;
+      document.getElementById("c-phone-label").innerText = d.cPhoneLabel;
+      document.getElementById("c-email-label").innerText = d.cEmailLabel;
+      document.getElementById("c-location-label").innerText = d.cLocationLabel;
+      document.getElementById("footer-text").innerText = d.footerText;
+    }
+
+    document.getElementById("lang-toggle").addEventListener("click", () => {
+      const newLang = (localStorage.getItem("lang") === "en") ? "bn" : "en";
+      setLang(newLang);
+    });
+
+    // Default = Bengali
+    setLang(localStorage.getItem("lang") || "bn");
+  </script>
+</body>
+</html>

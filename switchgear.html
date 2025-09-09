@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Switchgear - MAA SANDHYA ELECTRONICS</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #fff;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 28px;
+      background: rgba(0,0,0,0.35);
+      backdrop-filter: blur(6px);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      box-shadow: 0 3px 15px rgba(0,0,0,0.6);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.6rem;
+      color: #00ffb7;
+    }
+    .contact-btn {
+      background: linear-gradient(90deg, #00ffb7, #00bfff);
+      padding: 10px 18px;
+      border-radius: 8px;
+      color: #001;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 0 0 18px #00ffb7;
+      transition: 0.25s;
+    }
+    .contact-btn:hover {
+      box-shadow: 0 0 28px #00ffcc, 0 0 50px #00bfff;
+      transform: scale(1.05);
+    }
+    .container {
+      padding: 28px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #9fffe0;
+      text-shadow: 0 0 15px rgba(0,255,200,0.7);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 22px;
+    }
+    .card {
+      background: rgba(255,255,255,0.05);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 0 20px rgba(0,255,200,0.3);
+      transition: 0.3s;
+      text-align: center;
+      padding-bottom: 10px;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 0 30px rgba(0,255,200,0.7);
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-bottom: 3px solid #00ffb7;
+      box-shadow: 0 0 20px rgba(0,255,200,0.4);
+    }
+    .card h3 {
+      margin: 12px;
+      color: #00ffcc;
+      font-size: 1.2rem;
+    }
+    .card p {
+      margin: 0 12px 14px;
+      font-size: 0.9rem;
+      color: #e6fff7;
+    }
+    .contact-card {
+      margin-top: 50px;
+      background: rgba(0,0,0,0.4);
+      padding: 20px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 0 22px rgba(0,255,200,0.4);
+    }
+    .contact-card h2 {
+      margin-bottom: 12px;
+      color: #00ffcc;
+    }
+    .contact-card p, .contact-card a {
+      font-size: 0.95rem;
+      color: #f0faff;
+      text-decoration: none;
+    }
+    .map {
+      margin-top: 15px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 0 20px rgba(0,0,0,0.6);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Switchgear ⚙️</h1>
+    <a href="#contact" class="contact-btn">Contact Us</a>
+  </header>
+
+  <div class="container">
+    <h2>Our Switchgear Products</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://mccoymart.com/post/wp-content/webp-express/webp-images/uploads/Havells.jpg.webp" alt="Switches">
+        <h3>Switches</h3>
+        <p>Premium quality switches and regulators.</p>
+      </div>
+      <div class="card">
+        <img src="https://image.made-in-china.com/2f0j00TBrWMPDCvYpL/New-Design-Luxury-15A-PC-ABS-Double-American-Wall-Switch-Socket-Brand.jpg" alt="Sockets">
+        <h3>Sockets</h3>
+        <p>Durable sockets for residential & industrial use.</p>
+      </div>
+      <div class="card">
+        <img src="https://cdn.shopify.com/s/files/1/2980/5140/files/1-havells_large.jpg?v=1590826102" alt="MCBs">
+        <h3>MCBs</h3>
+        <p>Reliable MCBs for safe electrical distribution.</p>
+      </div>
+      <div class="card">
+        <img src="https://www.goldmedalindia.com/blog/wp-content/uploads/2023/02/955px-X-637px-Oct-DBs.jpg" alt="Fuses">
+        <h3>Fuses & DBs</h3>
+        <p>High-quality fuses and distribution boards.</p>
+      </div>
+    </div>
+
+    <!-- Contact -->
+    <div id="contact" class="contact-card">
+      <h2>Contact & Location</h2>
+      <p><strong>Name:</strong> Uttam Sahoo</p>
+      <p><strong>Address:</strong> Milannagar, Tamluk, West Bengal 721627</p>
+      <p><strong>Phone:</strong> <a href="tel:+919609090126">+91 9609090126</a></p>
+      <p><strong>WhatsApp:</strong> <a href="https://wa.me/919609090126" target="_blank">Chat on WhatsApp</a></p>
+      <p><strong>Email:</strong> <a href="mailto:uttamsahu29785@gmail.com">uttamsahu29785@gmail.com</a></p>
+      <div class="map">
+        <iframe src="https://www.google.com/maps?q=Milannagar,+Tamluk,+West+Bengal+721627&output=embed" 
+        width="100%" height="220" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
